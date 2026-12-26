@@ -11,7 +11,7 @@ ShopStream is a *fictional* small e-commerce retailer with a problem: late deliv
 5. Agile delivery and testing - _plan, build and check the fix_
 
 **5-week timeline**
-1. Discovery and requirements2
+1. Discovery and requirements
 2. Process maps and gap analysis
 3. SQL, Python, Excel
 4. Power BI dashboard
