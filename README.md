@@ -1,22 +1,28 @@
-# **Business Analyst Portfolio - ShopStream**
-***A self-directed case study with simulated stakeholders.***
+<h1 align="center">📊 Business Analyst Portfolio 📊</h1>
 
-ShopStream is a *fictional* small e-commerce retailer with a problem: late deliveries are driving complaints and poor reviews. Upper management at ShopStream have commissioned consultants to identify the root of the issue and propose a solution.
+<h3 align="center"> Anh Thu Vu</h3>
 
-**This portfolio comprises of 5 projects, each feeding into the next:**
-1. Discovery and requirements - _what is wrong, who cares, what is needed_
-2. Process mapping - _where orders get delayed today_
-3. Data analysis - _test the suspected causes with evidence_
-4. Power BI dashboard - _help the owner monitor and decide_
-5. Agile delivery and testing - _plan, build and check the fix_
+<h3 align="center"> Bachelor of Business Information Technology (Professional)</h3>
 
-**5-week timeline**
-1. Discovery and requirements
-2. Process maps and gap analysis
-3. SQL, Python, Excel
-4. Power BI dashboard
-5. Testing, final review
+<h2> 😄 Professional Summary </h2>
+<p>Hey there! I'm Anh Thu Vu, an undergraduate Business IT student with aspirations of pursuing a career as a business and data analyst. This portfolio is an informal showcase of my personal projects and case studies.
+
+  I work on these projects to demonstrate the following:
+  + Gathering and documenting business requirements
+  + Business process analysis and mapping
+  + Business analysis methodologies and frameworks (Agile, Scrum, BPMN)
+  + Data analysis and reporting (Excel, Python, SQL)
+  + Data visualisation (Power BI)
+  + Stakeholder management
+
+Take a look around!
+</p>
 
 ---
 
-**START DATE: 27/12/2026** | **END DATE: xx**
+<h2>📌 Projects</h2>
+
+| Project name  | Summary | Primary Skills |
+| ------------- | ------------- | ------------- |
+| ShopStream  | Business struggling with late deliveries and poor reviews  | Requirements, BPMN, Process Improvement |
+| Coming soon...  | Coming soon...  | Coming soon... |
