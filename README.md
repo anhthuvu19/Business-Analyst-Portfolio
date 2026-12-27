@@ -24,5 +24,5 @@ Take a look around!
 
 | Project name  | Summary | Primary Skills |
 | ------------- | ------------- | ------------- |
-| ShopStream  | Business struggling with late deliveries and poor reviews  | Requirements, BPMN, Process Improvement |
+| ShopStream  | E-commerce business struggling with late deliveries and poor reviews  | Requirements, BPMN, Process Improvement |
 | Coming soon...  | Coming soon...  | Coming soon... |
